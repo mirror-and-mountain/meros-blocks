@@ -10,6 +10,21 @@ First-party query, menu and layout blocks for Meros themes.
 
 Detailed documentation is maintained in [meros-docs](https://github.com/mirror-and-mountain/meros-docs).
 
+## Testing before a pull request or release
+
+Run `composer test` and `composer test:integration` from a source checkout with
+development dependencies. From a consuming theme, also run:
+
+```sh
+wp meros:test settings --all --provider=meros_blocks
+```
+
+This checks package setting registration in isolated WordPress with a dedicated
+test database. Keep the block boot/rendering and query/menu regression suites:
+the shared registration checks do not exercise block behavior. See the
+[testing workflow](https://github.com/mirror-and-mountain/meros-docs/blob/main/framework/testing/README.md)
+for setup and CI/release gates.
+
 ## License
 
 MIT.
