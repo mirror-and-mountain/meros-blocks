@@ -17,10 +17,11 @@ development dependencies. From a consuming theme, also run:
 
 ```sh
 wp meros:test settings --all --provider=meros_blocks
+wp meros:test views --all --provider=meros_blocks
 ```
 
-This checks package setting registration in isolated WordPress with a dedicated
-test database. Keep the block boot/rendering and query/menu regression suites:
+These check package setting registration and view resolution/compilation in
+isolated WordPress with a dedicated test database. Keep the block boot/rendering and query/menu regression suites:
 the shared registration checks do not exercise block behavior. See the
 [testing workflow](https://github.com/mirror-and-mountain/meros-docs/blob/main/framework/testing/README.md)
 for setup and CI/release gates.
