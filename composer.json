@@ -13,7 +13,7 @@
     "require": {},
     "require-dev": {
         "illuminate/testing": "^13.0",
-        "mirror-and-mountain/meros-framework": "^1.2",
+        "mirror-and-mountain/meros-framework": "^1.0@beta",
         "phpunit/phpunit": "^9.6",
         "yoast/phpunit-polyfills": "^3.1"
     },
@@ -38,6 +38,6 @@
             "provider": "MM\\Meros\\Blocks\\ServiceProvider"
         }
     },
-    "minimum-stability": "stable",
+    "minimum-stability": "beta",
     "prefer-stable": true
 }
