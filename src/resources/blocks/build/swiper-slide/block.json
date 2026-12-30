@@ -26,7 +26,6 @@
     }
   },
   "editorScript": "file:./index.js",
-  "style": "file:./index.css",
   "parent": [
     "meros/swiper"
   ],

@@ -10,11 +10,18 @@ use MM\Meros\Blocks\Support\MasonryQuery;
 use MM\Meros\Blocks\Support\SearchableQuery;
 
 use MM\Meros\Contracts\Orchestrators\ComponentsOrchestrator;
+use MM\Meros\Contracts\Features\Components\Block;
 use MM\Meros\Contracts\Features\Components\DynamicBlock;
 
 class Orchestrator extends ComponentsOrchestrator {
 
     protected function configure(): void {
+        foreach (['swiper', 'swiper-slide'] as $name) {
+            $this->blocks()->make(function (Block $block) use ($name) {
+                $block->name($name);
+                $block->path($name);
+            });
+        }
         $this->configureDynamicMegaMenu();
         $this->configureMasonryQuery();
         SearchableQuery::boot();
